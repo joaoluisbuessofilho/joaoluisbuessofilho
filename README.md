@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o João Luís! 👋
 
-<!--
-**joaoluisbuessofilho/joaoluisbuessofilho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Moro em Botucatu/SP. Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na FATEC Botucatu, atualmente no 5º semestre (3º ano). Sou um entusiasta do ecossistema GNU/Linux e focado no desenvolvimento de soluções voltadas para **Backend** e **Infraestrutura Corporativa**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Ferramentas
+Aqui estão as linguagens e ambientes com os quais tenho afinidade e venho desenvolvendo meus projetos acadêmicos e pessoais:
+
+*   **Linguagens de Programação:** Java e C
+*   **Sistemas Operacionais & Infra:** Administração Linux (experiência prática e troubleshooting com distribuições baseadas em Debian e Arch)
+*   **Design & Prototipagem:** Figma e GIMP (utilizados para modelar fluxos e interfaces antes do código)
+
+---
+
+### 📜 Certificações Relevantes
+Buscando sempre consolidar as bases de infraestrutura, redes e segurança:
+
+*   **Cisco** - Introdução à Cibersegurança
+*   **Cisco** - NDG Linux Unhatched
+
+---
+
+### 🤝 Conecte-se Comigo
+*   **LinkedIn:** [João Luís Buesso Filho](https://www.linkedin.com/in/joaoluisbuessofilho)
+*   **E-mail:** [joaoluisbuessofilho@gmail.com](mailto:joaoluisbuessofilho@gmail.com)
