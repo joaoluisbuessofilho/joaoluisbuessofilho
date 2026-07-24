@@ -1,26 +1,36 @@
-# Olá, eu sou o João Luís! 👋
+# Hi there, I'm João Luís 👋
 
-Moro em Botucatu/SP. Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na FATEC Botucatu, atualmente no 5º semestre (3º ano). Sou um entusiasta do ecossistema GNU/Linux e focado no desenvolvimento de soluções voltadas para **Backend** e **Infraestrutura Corporativa**.
+I'm a **Software Analysis & Development (ADS)** student based in Botucatu, SP (Brazil), currently in my 5th semester at FATEC Botucatu.
+
+I am a **GNU/LINUX ecosystem enthusiast** focusing on developing solutions for **Backend Development and Corporate Infrastructure**
+---
+
+### 🛠️ Tech Stack & Tools
+
+**Languages & Backend:**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+**Operating Systems & Infrastructure:**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+
+**UI/UX Prototyping & Design:**
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=for-the-badge&logo=gimp&logoColor=white)
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
-Aqui estão as linguagens e ambientes com os quais tenho afinidade e venho desenvolvendo meus projetos acadêmicos e pessoais:
+### 📜 Certifications
 
-*   **Linguagens de Programação:** Java e C
-*   **Sistemas Operacionais & Infra:** Administração Linux (experiência prática e troubleshooting com distribuições baseadas em Debian e Arch)
-*   **Design & Prototipagem:** Figma e GIMP (utilizados para modelar fluxos e interfaces antes do código)
+- **Cisco Networking Academy:** Introduction to Cybersecurity
+- **Cisco Networking Academy:** NDG Linux Unhatched
 
 ---
 
-### 📜 Certificações Relevantes
-Buscando sempre consolidar as bases de infraestrutura, redes e segurança:
+### 🤝 Connect with Me
 
-*   **Cisco** - Introdução à Cibersegurança
-*   **Cisco** - NDG Linux Unhatched
-
----
-
-### 🤝 Conecte-se Comigo
-*   **LinkedIn:** [João Luís Buesso Filho](https://www.linkedin.com/in/joaoluisbuessofilho)
-*   **E-mail:** [joaoluisbuessofilho@gmail.com](mailto:joaoluisbuessofilho@gmail.com)
+- **LinkedIn:** [João Luís Buesso Filho](https://www.linkedin.com/in/joaoluisbuessofilho)
+- **Email:** [joaoluisbuessofilho@gmail.com](mailto:joaoluisbuessofilho@gmail.com)
