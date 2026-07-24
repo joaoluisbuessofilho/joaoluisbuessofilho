@@ -2,7 +2,8 @@
 
 I'm a **Software Analysis & Development (ADS)** student based in Botucatu, SP (Brazil), currently in my 5th semester at FATEC Botucatu.
 
-I am a **GNU/LINUX ecosystem enthusiast** focusing on developing solutions for **Backend Development and Corporate Infrastructure**
+I am a **GNU/Linux ecosystem enthusiast** focused on developing solutions for **Backend Development and Corporate Infrastructure**.
+
 ---
 
 ### 🛠️ Tech Stack & Tools
